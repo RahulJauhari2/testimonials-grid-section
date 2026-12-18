@@ -92,6 +92,9 @@ img {
 }
 .daniel {
   background-color: var(--purple-500);
+  background-image: url('./images/bg-pattern-quotation.svg');
+  background-repeat: no-repeat;
+  background-position: top right 1.5rem;
   img {
     border: 2px solid var(--purple-300);
   }
