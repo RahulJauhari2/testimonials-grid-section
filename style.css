@@ -119,6 +119,8 @@ img {
 }
 footer {
   text-align: center;
+  position: fixed;
+  bottom: 0.5rem;
 }
 @media (min-width: 1024px) {
   body {
