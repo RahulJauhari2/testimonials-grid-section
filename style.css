@@ -28,6 +28,7 @@
   --space: 0.25rem;
 }
 body {
+  min-height: 100vh;
   background-color: var(--grey-100);
   font-size: 0.8125rem;
   font-family: var(--font);
