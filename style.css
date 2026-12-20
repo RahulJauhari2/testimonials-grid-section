@@ -128,6 +128,7 @@ footer {
     flex-direction: column;
     justify-content: center; 
     align-items: center;
+  }
   main {
     margin: 24px auto;
     max-width: 1110px;
@@ -138,7 +139,6 @@ footer {
   }
   .card {
     margin: 0;
-    padding: 26px 32px;
   }
   .daniel {
     grid-column-start: 1;
